@@ -1,5 +1,4 @@
-// Khela Heijau - registration link.
-// Replace the text between the quotes with your registration app link (the one that opens the form), then save.
+// Khela Heijau - registration link (the Google Apps Script web app).
 window.KH_CONFIG = {
-  registerUrl: 'https://github.com/Satyakimahanti/khelaheijau.github.io/edit/main/config.js'
+  registerUrl: 'https://script.google.com/macros/s/AKfycbw0Xh7kqJZRa2ym7xpmoCLoJA4eg5XFJ4uZWXZ4h--SMu1VURHDFRfBdY11kVJyeCRI/exec'
 };
