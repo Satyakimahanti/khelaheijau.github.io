@@ -1,0 +1,4 @@
+// Minimal service worker: lets phones offer "Install app / Add to Home Screen". Pages are always loaded fresh from the internet.
+self.addEventListener('install', function (e) { self.skipWaiting(); });
+self.addEventListener('activate', function (e) { e.waitUntil(self.clients.claim()); });
+self.addEventListener('fetch', function (e) { e.respondWith(fetch(e.request)); });
